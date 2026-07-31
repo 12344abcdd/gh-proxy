@@ -1,0 +1,8 @@
+# Worker 名称，自定义即可
+name = "my-worker"
+# 入口文件就是你的 index.js
+main = "index.js"
+# 兼容日期，使用近期日期
+compatibility_date = "2026-07-30"
+
+# 重点：不要写 [site] 整段配置！有[site]就会去寻找静态文件目录，导致报错
